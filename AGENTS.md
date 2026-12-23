@@ -10,7 +10,7 @@ newbe-pro 组织的 `.github` 仓库。GitHub 在组织页面上显示 `profile/
 
 - `profile/README.md`：组织主页，中文为主，附英文简介。
 - `README.md`：本仓库自身的说明，不显示在组织主页上。
-- `.hagicode/project.yaml`：声明 pas-if 的 Skill Kit（`scan-36c521b2`），里面有 `github-profile` skill。
+- `.hagicode/project.yaml`：在 `skillKits` 里声明 `hagicode-extend`（workflow 为 `local-hub-source`）和 pas-if 的 Kit（固定名称 `newbe:pas-if`，里面有 `github-profile` skill）。
 - `.gitea/workflows/sync-main.yml`：把 NAS 上的 `main` 快进同步到 GitHub。
 
 ## 检查
